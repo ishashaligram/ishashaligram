@@ -1,86 +1,124 @@
-# Hi, I'm Isha! 👋
+<h1 align="center">Hi, I'm Isha Shaligram 👋</h1>
 
-I am an Information Technology student building practical, responsible AI systems and full-stack products. My work focuses on grounded answers, traceable evidence, human approval, and clear evaluation—not just AI demos.
+<h3 align="center">AI & Full-Stack Developer building grounded, evaluated and human-supervised AI products</h3>
 
-## Featured AI Agent Portfolio
+<p align="center">
+  <a href="mailto:ishashaligram@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Isha" /></a>
+  <a href="https://github.com/ishashaligram"><img src="https://img.shields.io/badge/GitHub-View%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="Isha's GitHub profile" /></a>
+</p>
 
-These four internship projects cover retrieval, review intelligence, evidence-first research, and workflow automation. Each repository includes the problem, approach, safeguards, evaluation evidence, setup instructions, and a recruiter-friendly demo.
-
-### 1. [Department FAQ Agent](https://github.com/ishashaligram/kjsit-campus-faq-agent)
-
-A document-grounded assistant that answers questions from a defined department corpus, shows page-level citations, and refuses questions when the available evidence is insufficient.
-
-- **Demonstrates:** grounding, BM25 retrieval, citations, refusal behaviour, and human review
-- **Evidence:** 28-question development set, 10-question regression set, and a 24-question post-change check
-- **Stack:** Python, BM25 retrieval, optional Claude answer generation, HTML/CSS/JavaScript
-- **Demo:** [Watch the two-minute recording](https://1drv.ms/v/c/23115115f416c398/IQAWFcvUBzG7RZuj9p2nr5DZAU3gmWpV1tM9GumGwZJyJRw)
-
-[Explore the repository →](https://github.com/ishashaligram/kjsit-campus-faq-agent)
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Responsible%20AI-Human%20in%20the%20Loop-7C3AED?style=flat-square" alt="Responsible AI" />
+</p>
 
 ---
 
-### 2. [Staywise — Hotel Review Intelligence](https://github.com/ishashaligram/staywise-review-intelligence)
+## 🚀 Featured AI Agent Portfolio
 
-A review-analysis workspace that groups a reproducible sample of 100 hotel reviews into themes, links insights to source reviews, and prepares editable response drafts for human approval.
+Four practical projects built around a simple principle: **AI output should be useful, traceable, tested and reviewable.**
 
-- **Demonstrates:** prompt design, source-linked analysis, evaluation, and human-in-the-loop response workflows
-- **Standout feature:** Evidence Lock accepts optional AI output only when its quoted evidence exactly matches the selected source review
-- **Stack:** React, Vite, Node.js, deterministic theme analysis, optional Gemini
-- **Demo:** [Watch the project recording](https://1drv.ms/v/c/23115115f416c398/IQAAZdlGEwFYTIf5sQIZi7ppAdTy87WULjNZzFbalJibd3I?e=vK2AbP)
+| Project | What it solves | Evidence recruiters can inspect |
+|---|---|---|
+| 🎓 **[Department FAQ Agent](https://github.com/ishashaligram/kjsit-campus-faq-agent)** | Answers from approved department documents with citations and refusal behaviour | 62 recorded evaluation questions across three test sets |
+| 🏨 **[Staywise](https://github.com/ishashaligram/staywise-review-intelligence)** | Turns 100 hotel reviews into source-linked themes and editable replies | 30 reference cases, 25 exact-data checks and Evidence Lock |
+| 🔎 **[Briefly](https://github.com/ishashaligram/briefly-evidence-first-research)** | Produces decision-ready market briefs with claim-level sources | 20 adversarial grounding, freshness, conflict and refusal checks |
+| ⚡ **[PulseOps](https://github.com/ishashaligram/pulseops-workflow-agent)** | Finds spreadsheet exceptions and drafts an explainable status report | Deterministic rules, guarded imports, structured exports and audit trail |
 
-[Explore the repository →](https://github.com/ishashaligram/staywise-review-intelligence)
+### 🎓 Department FAQ Agent
 
----
+> **Grounded campus answers—with evidence or an honest “I don't know.”**
 
-### 3. [Briefly — Evidence-First Research Studio](https://github.com/ishashaligram/briefly-evidence-first-research)
+A Python retrieval system that searches a defined department corpus, returns page-level citations and refuses weakly supported questions. Its README openly documents false refusals, source conflicts, a reverted idea and remaining limitations.
 
-A decision-support tool that turns a market question into a one-page brief where factual claims remain connected to sources, uncertainty is visible, and publication requires reviewer approval.
+**Python · BM25 retrieval · Citations · Refusal logic · Optional Claude**
 
-- **Demonstrates:** research discipline, claim-level citations, source-quality labels, conflict handling, and fact-checking
-- **Evidence:** 20 adversarial acceptance cases covering grounding, freshness, conflicts, and refusal behaviour
-- **Stack:** React, TypeScript, Express, SQLite, Zod, optional OpenAI web research
-- **Demo:** [Watch the two-minute recording](https://1drv.ms/v/c/23115115f416c398/IQCJoL_cAdLWTZanAmHnprVEAZXCsMaZhu5bzePrzqYqab8?e=ekfqKP)
-
-[Explore the repository →](https://github.com/ishashaligram/briefly-evidence-first-research)
+[**Repository →**](https://github.com/ishashaligram/kjsit-campus-faq-agent) &nbsp;·&nbsp; [**2-minute demo →**](https://1drv.ms/v/c/23115115f416c398/IQAWFcvUBzG7RZuj9p2nr5DZAU3gmWpV1tM9GumGwZJyJRw)
 
 ---
 
-### 4. [PulseOps — Explainable Workflow Automation Agent](https://github.com/ishashaligram/pulseops-workflow-agent)
+### 🏨 Staywise — Hotel Review Intelligence
 
-An operations agent that reads spreadsheet data, validates its schema, flags exceptions using explainable rules, and drafts a structured status note behind a human approval gate.
+<p align="center">
+  <a href="https://github.com/ishashaligram/staywise-review-intelligence">
+    <img src="https://raw.githubusercontent.com/ishashaligram/staywise-review-intelligence/main/docs/screenshots/staywise-overview.png" alt="Staywise hotel review intelligence dashboard" width="850" />
+  </a>
+</p>
 
-- **Demonstrates:** tool use, structured output, error handling, explainable rules, and auditability
-- **Inputs and outputs:** XLSX, CSV, TSV, JSON, and text-based PDF input; PDF, JSON, and TXT report export
-- **Stack:** React, TypeScript, Node.js, Vite, Server-Sent Events
-- **Responsible design:** local-first file processing with no automatic publication
+> **Review intelligence that keeps every insight tied to its source.**
 
-[Explore the repository →](https://github.com/ishashaligram/pulseops-workflow-agent)
+Staywise groups a reproducible sample of 100 hotel reviews into themes and prepares editable replies for human approval. Its standout **Evidence Lock** rejects optional AI output when quoted evidence cannot be found exactly in the selected review.
 
-## What this portfolio demonstrates
+**React · Vite · Node.js · Evaluation · Optional Gemini · Human approval**
 
-| Capability | Project evidence |
+[**Repository →**](https://github.com/ishashaligram/staywise-review-intelligence) &nbsp;·&nbsp; [**Project demo →**](https://1drv.ms/v/c/23115115f416c398/IQAAZdlGEwFYTIf5sQIZi7ppAdTy87WULjNZzFbalJibd3I?e=vK2AbP)
+
+---
+
+### 🔎 Briefly — Evidence-First Research Studio
+
+<p align="center">
+  <a href="https://github.com/ishashaligram/briefly-evidence-first-research">
+    <img src="https://raw.githubusercontent.com/ishashaligram/briefly-evidence-first-research/main/docs/screenshots/01-workspace-hero.png" alt="Briefly evidence-first research workspace" width="850" />
+  </a>
+</p>
+
+> **A one-page market brief where every important claim remains auditable.**
+
+Briefly keeps factual claims connected to sources, exposes confidence and verification state, and requires reviewer approval before publication. It includes a local-first demo, persistent audit data and optional live web research.
+
+**React · TypeScript · Express · SQLite · Zod · Optional OpenAI research**
+
+[**Repository →**](https://github.com/ishashaligram/briefly-evidence-first-research) &nbsp;·&nbsp; [**2-minute demo →**](https://1drv.ms/v/c/23115115f416c398/IQCJoL_cAdLWTZanAmHnprVEAZXCsMaZhu5bzePrzqYqab8?e=ekfqKP)
+
+---
+
+### ⚡ PulseOps — Explainable Workflow Automation
+
+> **Spreadsheet operations transformed into explainable exceptions and an approved status note.**
+
+PulseOps validates operational files, applies five deterministic exception rules, shows the evidence behind every flag and exports an approved report. Files are processed locally, and image-only PDFs fail clearly instead of producing unreliable results.
+
+**React · TypeScript · Node.js · XLSX/CSV/PDF · Structured output · Audit trail**
+
+[**Repository →**](https://github.com/ishashaligram/pulseops-workflow-agent)
+
+---
+
+## 🧠 What I Bring
+
+- **AI engineering:** retrieval, grounding, citations, structured outputs, prompt design and evaluation
+- **Full-stack development:** React, TypeScript, JavaScript, Node.js, Express, Python and REST APIs
+- **Responsible product thinking:** privacy boundaries, visible limitations, safe failure and human approval
+- **Evidence-first communication:** reproducible checks, source-linked claims, demo recordings and honest failure analysis
+
+## 🛠️ Technical Toolkit
+
+| Area | Technologies |
 |---|---|
-| Grounding and refusal | Department FAQ Agent answers from a defined corpus and refuses weakly supported questions |
-| Prompt and response controls | Staywise links themes to reviews and keeps every response behind human approval |
-| Research and source discipline | Briefly keeps factual claims attached to sources and exposes uncertainty |
-| Tool use and structured workflows | PulseOps validates files, explains exceptions, and exports approved reports |
-| Evaluation | Each project documents tests, limitations, or reproducible checks |
-| Responsible AI | Citations, privacy boundaries, explicit limitations, and human approval are built into the workflows |
+| Languages | JavaScript, TypeScript, Python, Java, SQL, HTML/CSS, C++ |
+| Frontend | React, Vite, Tailwind CSS |
+| Backend | Node.js, Express, Flask, REST APIs, Servlets and JSP |
+| AI & data | Retrieval systems, prompt engineering, structured output, evaluation, MediaPipe, OpenCV |
+| Databases & design | SQLite, MySQL, Figma, Canva |
 
-## Technical Skills
+<details>
+<summary><b>More projects and collaborations</b></summary>
+<br />
 
-- **Languages:** JavaScript, TypeScript, Python, Java, SQL, HTML5/CSS, C++
-- **Frontend:** React, Vite, Tailwind CSS
-- **Backend:** Node.js, Express, Flask, REST APIs, Servlets and JSP
-- **AI and data:** retrieval systems, prompt engineering, structured outputs, evaluation, MediaPipe, OpenCV
-- **Databases and design:** SQLite, MySQL, Figma, Canva
-
-## Other Projects & Collaborations
-
-- **[AI-Driven Football Talent Recognition System](https://github.com/Moksh1112/sports-ai-v0-2.o)** — Python, Flask, MediaPipe, and OpenCV
+- **[AI-Driven Football Talent Recognition System](https://github.com/Moksh1112/sports-ai-v0-2.o)** — Python, Flask, MediaPipe and OpenCV
 - **[MedVault](https://github.com/Jinay-paleja/MedVault1)** — three-tier clinic management web application
 - **[RadioFlow AI](https://github.com/ishashaligram/RadioFlow-AI)** — generative AI application
 
-## Let's connect
+</details>
 
-I am open to internships and opportunities involving AI engineering, full-stack development, responsible AI, and product-focused software development.
+---
+
+<p align="center">
+  <b>Open to internships in AI engineering, full-stack development and product-focused software development.</b>
+  <br /><br />
+  <a href="mailto:ishashaligram@gmail.com">Let's build something useful together →</a>
+</p>
