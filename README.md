@@ -23,10 +23,10 @@ Four practical projects built around a simple principle: **AI output should be u
 
 | Project | What it solves | Evidence recruiters can inspect |
 |---|---|---|
-| 🎓 **[Department FAQ Agent](https://github.com/ishashaligram/kjsit-campus-faq-agent)** | Answers from approved department documents with citations and refusal behaviour | 62 recorded evaluation questions across three test sets |
-| 🏨 **[Staywise](https://github.com/ishashaligram/staywise-review-intelligence)** | Turns 100 hotel reviews into source-linked themes and editable replies | 30 reference cases, 25 exact-data checks and Evidence Lock |
-| 🔎 **[Briefly](https://github.com/ishashaligram/briefly-evidence-first-research)** | Produces decision-ready market briefs with claim-level sources | 20 adversarial grounding, freshness, conflict and refusal checks |
-| ⚡ **[PulseOps](https://github.com/ishashaligram/pulseops-workflow-agent)** | Finds spreadsheet exceptions and drafts an explainable status report | Deterministic rules, guarded imports, structured exports and audit trail |
+| 🎓 **[Department FAQ Agent](https://kjsit-campus-faq-agent.vercel.app)** | Answers from approved department documents with citations and refusal behaviour | 62 recorded evaluation questions across three test sets |
+| 🏨 **[Staywise](https://staywise-review-intelligence.vercel.app)** | Turns 100 hotel reviews into source-linked themes and editable replies | 30 reference cases, 25 exact-data checks and Evidence Lock |
+| 🔎 **[Briefly](https://briefly-evidence-first-research.vercel.app)** | Produces decision-ready market briefs with claim-level sources | 20 adversarial grounding, freshness, conflict and refusal checks |
+| ⚡ **[PulseOps](https://pulseops-workflow-agent.vercel.app)** | Finds spreadsheet exceptions and drafts an explainable status report | Deterministic rules, guarded imports, structured exports and audit trail |
 
 ### 🎓 Department FAQ Agent
 
@@ -36,14 +36,14 @@ A Python retrieval system that searches a defined department corpus, returns pag
 
 **Python · BM25 retrieval · Citations · Refusal logic · Optional Claude**
 
-[**Repository →**](https://github.com/ishashaligram/kjsit-campus-faq-agent) &nbsp;·&nbsp; [**2-minute demo →**](https://1drv.ms/v/c/23115115f416c398/IQAWFcvUBzG7RZuj9p2nr5DZAU3gmWpV1tM9GumGwZJyJRw)
+[**Live App ↗**](https://kjsit-campus-faq-agent.vercel.app) &nbsp;·&nbsp; [**Repository →**](https://github.com/ishashaligram/kjsit-campus-faq-agent) &nbsp;·&nbsp; [**2-minute demo →**](https://1drv.ms/v/c/23115115f416c398/IQAWFcvUBzG7RZuj9p2nr5DZAU3gmWpV1tM9GumGwZJyJRw)
 
 ---
 
 ### 🏨 Staywise — Hotel Review Intelligence
 
 <p align="center">
-  <a href="https://github.com/ishashaligram/staywise-review-intelligence">
+  <a href="https://staywise-review-intelligence.vercel.app">
     <img src="https://raw.githubusercontent.com/ishashaligram/staywise-review-intelligence/main/docs/screenshots/staywise-overview.png" alt="Staywise hotel review intelligence dashboard" width="850" />
   </a>
 </p>
@@ -54,14 +54,14 @@ Staywise groups a reproducible sample of 100 hotel reviews into themes and prepa
 
 **React · Vite · Node.js · Evaluation · Optional Gemini · Human approval**
 
-[**Repository →**](https://github.com/ishashaligram/staywise-review-intelligence) &nbsp;·&nbsp; [**Project demo →**](https://1drv.ms/v/c/23115115f416c398/IQAAZdlGEwFYTIf5sQIZi7ppAdTy87WULjNZzFbalJibd3I?e=vK2AbP)
+[**Live App ↗**](https://staywise-review-intelligence.vercel.app) &nbsp;·&nbsp; [**Repository →**](https://github.com/ishashaligram/staywise-review-intelligence) &nbsp;·&nbsp; [**Project demo →**](https://1drv.ms/v/c/23115115f416c398/IQAAZdlGEwFYTIf5sQIZi7ppAdTy87WULjNZzFbalJibd3I?e=vK2AbP)
 
 ---
 
 ### 🔎 Briefly — Evidence-First Research Studio
 
 <p align="center">
-  <a href="https://github.com/ishashaligram/briefly-evidence-first-research">
+  <a href="https://briefly-evidence-first-research.vercel.app">
     <img src="https://raw.githubusercontent.com/ishashaligram/briefly-evidence-first-research/main/docs/screenshots/01-workspace-hero.png" alt="Briefly evidence-first research workspace" width="850" />
   </a>
 </p>
@@ -70,9 +70,9 @@ Staywise groups a reproducible sample of 100 hotel reviews into themes and prepa
 
 Briefly keeps factual claims connected to sources, exposes confidence and verification state, and requires reviewer approval before publication. It includes a local-first demo, persistent audit data and optional live web research.
 
-**React · TypeScript · Express · SQLite · Zod · Optional OpenAI research**
+**React · TypeScript · Express · Neon Postgres · Zod · Optional OpenAI research**
 
-[**Repository →**](https://github.com/ishashaligram/briefly-evidence-first-research) &nbsp;·&nbsp; [**2-minute demo →**](https://1drv.ms/v/c/23115115f416c398/IQCJoL_cAdLWTZanAmHnprVEAZXCsMaZhu5bzePrzqYqab8?e=ekfqKP)
+[**Live App ↗**](https://briefly-evidence-first-research.vercel.app) &nbsp;·&nbsp; [**Repository →**](https://github.com/ishashaligram/briefly-evidence-first-research) &nbsp;·&nbsp; [**2-minute demo →**](https://1drv.ms/v/c/23115115f416c398/IQCJoL_cAdLWTZanAmHnprVEAZXCsMaZhu5bzePrzqYqab8?e=ekfqKP)
 
 ---
 
@@ -84,7 +84,7 @@ PulseOps validates operational files, applies five deterministic exception rules
 
 **React · TypeScript · Node.js · XLSX/CSV/PDF · Structured output · Audit trail**
 
-[**Repository →**](https://github.com/ishashaligram/pulseops-workflow-agent)
+[**Live App ↗**](https://pulseops-workflow-agent.vercel.app) &nbsp;·&nbsp; [**Repository →**](https://github.com/ishashaligram/pulseops-workflow-agent)
 
 ---
 
@@ -103,7 +103,7 @@ PulseOps validates operational files, applies five deterministic exception rules
 | Frontend | React, Vite, Tailwind CSS |
 | Backend | Node.js, Express, Flask, REST APIs, Servlets and JSP |
 | AI & data | Retrieval systems, prompt engineering, structured output, evaluation, MediaPipe, OpenCV |
-| Databases & design | SQLite, MySQL, Figma, Canva |
+| Databases & design | Neon Postgres, SQLite, MySQL, Figma, Canva |
 
 <details>
 <summary><b>More projects and collaborations</b></summary>
